@@ -1,0 +1,15 @@
+{
+  "deployments": {
+    "data-migration": {
+      "fabricItemId": "d7a5503e-7023-418c-9d01-c95587b15d93",
+      "fabricApiUrl": "https://pbipindcen2-centralindia.pbidedicated.windows.net/webapi/capacities/A5887C59-8DB2-4A6A-A27D-6994DCC6EB86/workloads/BaaS/BaaSService/automatic/v1/workspaces/d32e0239-51b5-4f0a-a06e-b13145d4e7b3/appbackends/d7a5503e-7023-418c-9d01-c95587b15d93/",
+      "fabricWorkspaceId": "d32e0239-51b5-4f0a-a06e-b13145d4e7b3",
+      "fabricTenantId": "f45de27c-093c-413b-be2d-a2a92f98cf24",
+      "publishableKey": "pk-J9xJBaDDy9czPf6s1DCq",
+      "hostingUrl": "https://lithe-heron-ac4265a435-centralindia.webapp.fabricapps.net",
+      "fabricDeepLink": "https://app.fabric.microsoft.com/groups/d32e0239-51b5-4f0a-a06e-b13145d4e7b3/appbackends/d7a5503e-7023-418c-9d01-c95587b15d93?ctid=f45de27c-093c-413b-be2d-a2a92f98cf24",
+      "deployedAt": "2026-08-23T06:30:21.020Z"
+    }
+  },
+  "active": "data-migration"
+}

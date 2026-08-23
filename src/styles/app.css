@@ -1,0 +1,62 @@
+/* ==========================================================================
+   Sales2Signoff / Fabric Data Agent UI Theme (Exact Replica)
+   ========================================================================== */
+
+:root {
+  --rail-bg: #06181F;
+  --sidebar-bg: #0A242E;
+  --sidebar-hover: #0E323F;
+  --sidebar-active: #113847;
+  --teal-btn-bg: #0C3844;
+  --teal-btn-border: #14B8A6;
+  --teal-primary: #14B8A6;
+  --teal-hover: #0D9488;
+  --text-muted: #7A9CA7;
+  --text-light: #E2E8F0;
+  
+  --header-bg: #FFFFFF;
+  --header-border: #E5E7EB;
+  --canvas-bg: #FFFFFF;
+  --input-border: #D1D5DB;
+  --input-focus: #14B8A6;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--canvas-bg);
+  color: #1E293B;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(122, 156, 167, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(122, 156, 167, 0.6);
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/rayfin-config",
+  "name": "fabric-data-agent-app",
+  "version": "1.0.0",
+  "displayName": "Microsoft Fabric Data Agent Studio",
+  "description": "Full-stack Microsoft Fabric App connected to Fabric Data Agents with Lakehouse querying and history vault",
+  "workspace": {
+    "defaultWorkspaceId": "ws-fabric-analytics-01",
+    "requiredCapacity": "F64",
+    "sku": "Fabric Capacity (Pay-as-you-go or Reserved)"
+  },
+  "fabricFeatures": {
+    "lakehouseIntegration": true,
+    "entraIdSso": true,
+    "dataAgentConnector": true,
+    "rayfinBackend": true,
+    "auditLogs": true
+  },
+  "dataAgent": {
+    "defaultPublishedUrl": "https://api.fabric.microsoft.com/v1/workspaces/ws-fabric-analytics-01/dataagents/agent-lakehouse-copilot/query",
+    "fallbackMockMode": true,
+    "timeoutMs": 45000,
+    "modelTarget": "gpt-4o-fabric-data-agent"
+  },
+  "hosting": {
+    "entryPoint": "dist/index.html",
+    "routing": "spa",
+    "corsOrigins": [
+      "https://app.fabric.microsoft.com",
+      "https://*.rayfin.windows.net"
+    ]
+  }
+}
